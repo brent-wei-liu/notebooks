@@ -1,0 +1,13 @@
+name: notebooks
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - jupyterlab=4
+  - notebook=7
+  - ipykernel
+  - numpy=2
+  - pandas=3
+  - matplotlib=3
+  - scikit-learn=1
